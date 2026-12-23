@@ -126,7 +126,6 @@ export default defineConfig([
       'no-else-return': ['error', { allowElseIf: false }],
       'no-empty': ['error', { allowEmptyCatch: true }],
       'no-empty-function': 'error',
-      'no-eq-null': 'error',
       'no-extend-native': 'error',
       'no-extra-bind': 'error',
       'no-implied-eval': 'warn',
