@@ -118,7 +118,7 @@ export default defineConfig([
       'logical-assignment-operators': ['warn', 'always', { enforceForIfStatements: true }],
       'max-classes-per-file': ['error', { ignoreExpressions: true, max: 5 }],
       'new-cap': ['warn', { capIsNew: false, properties: false }],
-      'no-await-in-loop': 'error',
+      'no-await-in-loop': 'warn',
       'no-console': 'warn',
       'no-constructor-return': 'error',
       'no-debugger': 'warn',
